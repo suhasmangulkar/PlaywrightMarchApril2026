@@ -1,0 +1,17 @@
+[
+    {
+        "title": "First Post - DDT",
+        "body": "This is first post created via DDT",
+        "userId": 1
+    },
+    {
+        "title": "Second Post - DDT",
+        "body": "This is Second post created via DDT",
+        "userId": 2
+    },
+    {
+        "title": "Third Post - DDT",
+        "body": "This is Third post created via DDT",
+        "userId": 3
+    }
+]
